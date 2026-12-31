@@ -1,7 +1,3 @@
-import platform
-import os
+🎉 HAPPY NEW YEAR 2027! 🎉
 
-print("Happy New Year!")
-
-print("Username:", os.environ.get("USERNAME"))
-print("Operating System:", platform.system())
+Wishing you happiness and success!
