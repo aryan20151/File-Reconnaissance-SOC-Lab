@@ -1,0 +1,7 @@
+import platform
+import os
+
+print("Happy New Year!")
+
+print("Username:", os.environ.get("USERNAME"))
+print("Operating System:", platform.system())
